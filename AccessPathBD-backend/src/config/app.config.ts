@@ -58,7 +58,7 @@ export const envSchema = z
   .transform((envs) => ({
     ...envs,
     REDIS_URL: envs.REDIS_PASSWORD
-      ? `redis://:${envs.REDIS_PASSWORD}@${envs.REDIS_HOST}:${envs.REDIS_PORT}`
+      ? `rediss://default:${envs.REDIS_PASSWORD}@${envs.REDIS_HOST}:${envs.REDIS_PORT}`
       : `redis://${envs.REDIS_HOST}:${envs.REDIS_PORT}`,
   }));
 
