@@ -1,0 +1,27 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource/noto-sans-bengali/400.css";
+@import "@fontsource/noto-sans-bengali/600.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-page text-navy antialiased; font-feature-settings: "cv11", "ss01"; }
+  /* Visible keyboard focus everywhere (WCAG 2.4.7) */
+  :focus-visible { outline: 2px solid #008a73; outline-offset: 2px; }
+  h1, h2, h3 { @apply tracking-tight; }
+  ::placeholder { color: #94a3b8; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Saved accessibility preferences (Account Settings) */
+html[data-text="large"] { font-size: 112.5%; }
+html[data-text="x-large"] { font-size: 125%; }
+html[data-contrast="high"] .text-muted { color: #334155 !important; }
+html[data-contrast="high"] .border-line { border-color: #64748b !important; }
+html[data-contrast="high"] ::placeholder { color: #475569; }
+html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-motion="reduce"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
