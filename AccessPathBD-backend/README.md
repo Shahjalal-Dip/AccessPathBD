@@ -62,11 +62,11 @@ Password for all: `Passw0rd!demo` (override with `SEED_PASSWORD` in `.env`).
 
 | Role | Email |
 |---|---|
-| Administrator | `admin@accesspath.test` |
-| Moderator | `moderator@accesspath.test` |
-| Contributor | `contributor@accesspath.test` |
+| Administrator | `admin@gmail.com` |
+| Moderator | `moderator@gmail.com` |
+| Contributor | `contributor@gmail.com` |
 
-The seeder also creates two extra contributors (`rafiq@accesspath.test`, `tanvir@accesspath.test`) who wrote the demo reviews. The seed data deliberately includes examples of every trust label (Current, Outdated, Disputed, Unknown) and a few pending reports so the moderation queue is not empty. Replace the placeholder buildings with your real campus data.
+The seeder also creates two extra contributors (`rafiq@gmail.com`, `tanvir@gmail.com`) who wrote the demo reviews. The seed data deliberately includes examples of every trust label (Current, Outdated, Disputed, Unknown) and a few pending reports so the moderation queue is not empty. Replace the placeholder buildings with your real campus data.
 
 ## 3. Scripts
 
