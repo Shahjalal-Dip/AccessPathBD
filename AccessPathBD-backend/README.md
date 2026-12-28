@@ -23,7 +23,7 @@ This project was started from the faculty NestJS boilerplate and keeps its struc
 ## 2. Setup
 
 ```bash
-cd backend
+cd AccessPathBD-backend
 pnpm install
 
 # environment file
@@ -243,7 +243,7 @@ pnpm test:e2e
 ## 10. Project structure
 
 ```
-backend/
+AccessPathBD-backend/
 ├── src/
 │   ├── main.ts, app.module.ts, app.setup.ts
 │   ├── config/            environment validation, database options, CLI data source
