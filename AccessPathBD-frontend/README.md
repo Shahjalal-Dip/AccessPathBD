@@ -1,6 +1,6 @@
 # AccessPath BD: Frontend
 
-Web application for AccessPath BD. Built with **Next.js 15** (App Router), **React 19**, **TypeScript** and **Tailwind CSS**. It follows the project's 28-screen Figma design and talks to the [backend API](../backend/README.md).
+Web application for AccessPath BD. Built with **Next.js 15** (App Router), **React 19**, **TypeScript** and **Tailwind CSS**. It follows the project's 28-screen Figma design and talks to the [backend API](../AccessPathBD-backend/README.md).
 
 ---
 
@@ -15,7 +15,7 @@ Web application for AccessPath BD. Built with **Next.js 15** (App Router), **Rea
 ## 2. Setup
 
 ```bash
-cd frontend
+cd AccessPathBD-frontend
 npm install
 cp .env.example .env.local      # Windows PowerShell: copy .env.example .env.local
 npm run dev                     # http://localhost:3000
@@ -137,7 +137,7 @@ The sidebar is built in one place, `src/lib/nav.ts`, so it does not change betwe
 ## 7. Project structure
 
 ```
-frontend/
+AccessPathBD-frontend/
 ├── public/campus.jpg               default building image
 ├── src/
 │   ├── app/
